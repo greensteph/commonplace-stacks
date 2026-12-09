@@ -28,12 +28,14 @@
     "design-metrics",
     "design-system-audits",
     "design-systems",
+    "design-tokens",
     "figma",
     "fonts",
     "generative-ui",
     "github-copilot",
     "knowledge-management",
     "sentient-design",
+    "storybook",
     "typography",
     "web-components"
   ]

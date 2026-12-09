@@ -1,0 +1,18 @@
+{
+  "id": "54acece8-2728-415f-862e-130ac9dd5dcd",
+  "url": "https://emcdanie.github.io/bella/?path=/docs/foundations-tokens--docs",
+  "title": "Bella Storybook: Foundations Tokens",
+  "author": "Elleta McDaniel",
+  "published_date": null,
+  "source": "emcdanie.github.io",
+  "summary": "A Storybook documentation page for Bella’s foundational design tokens.",
+  "type": "article",
+  "category": "Design System",
+  "tags": [
+    "design-systems",
+    "design-tokens",
+    "storybook"
+  ],
+  "note": "Styled Storybook implementation",
+  "added": "2026-12-09T12:58:50.167549+00:00"
+}
