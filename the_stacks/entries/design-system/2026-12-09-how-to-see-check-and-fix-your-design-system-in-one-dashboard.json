@@ -1,0 +1,21 @@
+{
+  "id": "d5b8bbce-4841-4337-9d6d-f7e5756163da",
+  "url": "https://intodesignsystems.substack.com/p/how-to-build-a-design-system-dashboard",
+  "title": "How to see, check and fix your Design System in one dashboard",
+  "author": "Into Design Systems",
+  "published_date": "2026-12-08",
+  "source": "intodesignsystems.substack.com",
+  "summary": "Session notes introduce CHIP, a dashboard Elleta McDaniel is building to monitor and maintain her BELLA design system. It brings together audits, Figma-to-code consistency checks, component documentation, and AI-generated fix plans that require human approval. The article also describes visual change reviews, rules derived from repeated requests, and pipeline checks that gate merges.",
+  "type": "article",
+  "category": "Design System",
+  "tags": [
+    "design-systems",
+    "design-metrics",
+    "ai-workflows",
+    "ai-agents",
+    "figma",
+    "design-system-audits"
+  ],
+  "note": null,
+  "added": "2026-12-09T12:40:44.510297+00:00"
+}
