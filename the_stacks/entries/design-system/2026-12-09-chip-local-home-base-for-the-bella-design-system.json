@@ -1,0 +1,21 @@
+{
+  "id": "b11c0198-3852-48ae-95f3-ffbe80292e0a",
+  "url": "https://github.com/emcdanie/chip",
+  "title": "CHIP — Local Home Base for the BELLA Design System",
+  "author": "emcdanie",
+  "published_date": "2026-04-26",
+  "source": "GitHub",
+  "summary": "CHIP is a local-first app and command-line tool for exploring and auditing the BELLA design system. It reads the BELLA repository, runs its health checks, indexes documentation and Notion pages, and answers questions with cited sources using local Ollama models. Its interface provides component maps, readiness scores, accessibility checks, and component notes.",
+  "type": "repo",
+  "category": "Design System",
+  "tags": [
+    "design-systems",
+    "design-system-audits",
+    "ai-agents",
+    "knowledge-management",
+    "component-contracts",
+    "design-tokens"
+  ],
+  "note": null,
+  "added": "2026-12-09T13:13:56.306609+00:00"
+}

@@ -2,6 +2,7 @@
 
 Newest first.
 
+- 2026-12-09 · Added [CHIP — Local Home Base for the BELLA Design System](https://github.com/emcdanie/chip) — Design System <!-- id:b11c0198-3852-48ae-95f3-ffbe80292e0a -->
 - 2026-12-09 · Added [Bella Storybook: Foundations Tokens](https://emcdanie.github.io/bella/?path=/docs/foundations-tokens--docs) — Design System <!-- id:54acece8-2728-415f-862e-130ac9dd5dcd -->
 - 2026-12-09 · Added [How to see, check and fix your Design System in one dashboard](https://intodesignsystems.substack.com/p/how-to-build-a-design-system-dashboard) — Design System <!-- id:d5b8bbce-4841-4337-9d6d-f7e5756163da -->
 - 2026-11-20 · Added [Claude Skills Marketplace — Themed Skill Packs for Claude Code and Claude.ai](https://github.com/polar-bear-org/claude-skills) — Skills <!-- id:02b355a8-d69a-42c0-b70b-4f9fb3ff9fdd -->
